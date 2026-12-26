@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://blog.rusanov.com/about</loc>
+    <loc>https://d-rusanov.ru/about</loc>
   </url>
 
   <url>
-    <loc>https://blog.rusanov.com</loc>
+    <loc>https://d-rusanov.ru</loc>
   </url>
 
   <url>
-    <loc>https://blog.rusanov.com/post/asyncio-with-multiprocessing</loc>
+    <loc>https://d-rusanov.ru/post/asyncio-with-multiprocessing</loc>
   </url>
 
   <url>
-    <loc>https://blog.rusanov.com/post/chat-gpt</loc>
+    <loc>https://d-rusanov.ru/post/chat-gpt</loc>
   </url>
 
   <url>
-    <loc>https://blog.rusanov.com/post/regex-explain</loc>
+    <loc>https://d-rusanov.ru/post/regex-explain</loc>
   </url>
 
   <url>
-    <loc>https://blog.rusanov.com/post/web-scraping-go</loc>
+    <loc>https://d-rusanov.ru/post/web-scraping-go</loc>
   </url>
 </urlset>

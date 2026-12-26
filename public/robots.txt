@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /api
+Disallow: /pult/
 Host: https://d-rusanov.ru/
 Sitemap: https://d-rusanov.ru/sitemap.xml

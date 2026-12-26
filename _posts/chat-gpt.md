@@ -1,12 +1,12 @@
 ---
 title: 'Оптимизация Бизнес-Процессов с GPT: Революция ИИ в Повышении Производительности'
 excerpt: 'ChatGPT, представитель нового поколения Large Language Models (LLM), буквально взорвал наше представление о ИИ, быстро став неотъемлемым инструментом нашей жизни'
-coverImage: '/assets/posts/preview/ai.png'
+coverImage: '/assets/posts/preview/ai.jpg'
 date: '2023-06-11T00:00:00.000Z'
 author:
 name: Дмитрий Русанов
 ogImage:
-    url: '/assets/posts/preview/ai.png'
+    url: '/assets/posts/preview/ai.jpg'
 tags: ['chat-gpt', 'ai', 'llm']
 section: 'backend'
 ---

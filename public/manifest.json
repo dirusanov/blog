@@ -1,9 +1,9 @@
 {
   "background_color": "#6da34d",
-  "description": "Hiello I'm Dmitrii RUsanov, I love talking about technology and other stuff.",
+  "description": "Hello, I'm Dmitrii Rusanov, I love talking about technology and other stuff.",
   "dir": null,
-  "display": "fullscreen",
-  "lang": "English",
+  "display": "browser",
+  "lang": "ru",
   "name": "Blog | Rusanov",
   "orientation": "portrait-primary",
   "prefer_related_applications": null,

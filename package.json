@@ -1,15 +1,14 @@
 {
   "author": "Dmitrii Rusanov <random1k11@gmail.ru> (https://d-rusanov.ru)",
   "name": "d-rusanov-blog",
-  "version": "1.1.3",
+  "version": "1.2.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "next build && next export",
+    "start": "npx serve out"
   },
   "dependencies": {
-    "@mailchimp/mailchimp_marketing": "^3.0.74",
     "date-fns": "^2.28.0",
     "dayjs": "^1.11.0",
     "feed": "^4.2.2",
@@ -17,7 +16,6 @@
     "highlight.js": "^11.5.0",
     "ms": "^2.1.3",
     "next": "^12.1.0",
-    "next-pwa": "^5.4.6",
     "next-seo": "^5.2.0",
     "react": "^17.0.2",
     "react-animated-burgers": "^1.2.8",

@@ -15,7 +15,7 @@ import { HOMEPAGE, URLs } from '@/lib/constants'
 
 export default function Post({ post }) {
   const router = useRouter()
-  const url = `${HOMEPAGE}posts/${post.slug}`
+  const url = `${HOMEPAGE}/post/${post.slug}`
 
   if (!router.isFallback && !post?.slug) {
     return <ErrorPage statusCode={404} />
@@ -40,19 +40,13 @@ export default function Post({ post }) {
             description: post.excerpt,
             images: [
               {
-                url: `${HOMEPAGE}_next/image?url=${encodeURIComponent(
-                  post.ogImage.url
-                )}&w=1920&q=75`,
+                url: `${HOMEPAGE}${post.ogImage.url}`,
                 alt: `${post.title} image cover`,
-                width: 200,
-                height: 200,
               },
             ],
             site_name: post.title,
           }}
           twitter={{
-            handle: '@handle',
-            site: '@site',
             cardType: 'summary_large_image',
           }}
         />

@@ -6,7 +6,7 @@ export default {
   canonical: HOMEPAGE,
   languageAlternates: [
     {
-      hrefLang: 'en',
+      hrefLang: 'ru',
       href: HOMEPAGE,
     },
   ],
@@ -15,21 +15,19 @@ export default {
       username: AUTHOR,
     },
     type: 'blog',
-    locale: 'en',
+    locale: 'ru',
     url: HOMEPAGE,
     site_name: 'Rusanov Blog',
     images: [
       {
-        url: 'https://blog.rusanov.com/icons/maskable_icon_x512.png',
-        width: 200,
-        height: 200,
+        url: 'https://d-rusanov.ru/icons/maskable_icon_x512.png',
+        width: 512,
+        height: 512,
         alt: "rusanov's Blog",
       },
     ],
   },
   twitter: {
-    handle: '@handle',
-    site: '@site',
     cardType: 'summary_large_image',
   },
 }

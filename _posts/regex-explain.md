@@ -1,12 +1,12 @@
 ---
 title: 'Регулярные выражения'
 excerpt: 'Регулярные выражения — это шаблоны, используемые для поиска информации в тексте. Например нужно найти все телефоны в большом тексте, это можно сделать с помощью регулярного выражения: "`^\+?[0-9]{3}-?[0-9]{6,12}$`".'
-coverImage: '/assets/posts/preview/regex.png'
+coverImage: '/assets/posts/preview/regex.jpg'
 date: '2021-11-07T00:00:00.000Z'
 author:
 name: Дмитрий Русанов
 ogImage:
-    url: '/assets/posts/preview/regex.png'
+    url: '/assets/posts/preview/regex.jpg'
 tags: ['regex']
 section: 'backend'
 ---

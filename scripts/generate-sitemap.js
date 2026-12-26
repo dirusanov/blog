@@ -27,7 +27,7 @@ const prettier = require('prettier')
 
                 return `
                         <url>
-                            <loc>${`https://blog.rusanov.com${route}`}</loc>
+                            <loc>${`https://d-rusanov.ru${route}`}</loc>
                         </url>
                     `
               })

@@ -7,13 +7,14 @@ import {
   colorBackgroundAndTransition,
   imageDarkModeSupport,
 } from '@/components/GlobalStyle'
-import { URLs } from '@/lib/constants'
+import { HOMEPAGE, URLs } from '@/lib/constants'
 
 const About = () => {
   return (
     <Container>
       <NextSeo
         title="About | RUSANOV"
+        canonical={`${HOMEPAGE}/about`}
         description="Привет! Я Дмитрий Русанов!"
       />
       <Title>About</Title>
@@ -27,7 +28,7 @@ const About = () => {
       <SubTitle>I love to talk about tech, contact me on</SubTitle>
       <IconHolder>
         <a
-            href={`maitlo:${URLs.MAIL}`}
+            href={`mailto:${URLs.MAIL}`}
             target="_blank"
             rel="noopener noreferrer"
         >
